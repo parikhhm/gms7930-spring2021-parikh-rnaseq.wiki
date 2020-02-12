@@ -7,7 +7,7 @@ conda create -n gms7930 python=3.5
 source activate gms7930
 ```
 
-Software sources:
+Software sources:  
 FASTQC: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/  
 SAMTOOLS: http://www.htslib.org/  
 STAR: https://github.com/alexdobin/STAR  
