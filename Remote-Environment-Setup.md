@@ -1,7 +1,26 @@
-Install mini conda:  
-https://docs.conda.io/en/latest/miniconda.html
+## Install Miniconda:  
+### 1.  Copy link address for Miniconda Linux 64-bit for Python 3.7 [here](https://docs.conda.io/en/latest/miniconda.html).
+    
+![](https://github.com/parikhhm/gms7930-spring2020-parikh-rnaseq/blob/master/images/conda_download.png)
 
-Create and activate new conda env
+### 2.  Download and install Miniconda3 to home directory on HPC
+```
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh
+```
+### 3. Add Miniconda to path
+
+    vim ~/.bashrc
+   
+    #In vim
+    i
+    export PATH="$HOME/miniconda3/bin:$PATH"
+    :wq
+
+    source ~/.bashrc
+
+
+## Create and activate new conda env
 ```
 conda create -n gms7930 python=3.5
 source activate gms7930
