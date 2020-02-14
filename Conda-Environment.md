@@ -20,5 +20,5 @@ conda install -c bioconda star
 conda install -c bioconda samtools
 conda install -c bioconda picard
 conda install -c bioconda fastqc
-
+conda install -c bioconda rna-seqc
 ```
