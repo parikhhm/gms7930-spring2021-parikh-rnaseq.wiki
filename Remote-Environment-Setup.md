@@ -1,9 +1,17 @@
+## Download PUTTY
+### 1. Download portable PuTTY [here](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+ ![](https://github.com/parikhhm/gms7930-spring2020-parikh-rnaseq/blob/master/images/putty_install.png)
+### 2. Open putty and specify Host Name `sc.rc.usf.edu` and Port 22
+ ![](https://github.com/parikhhm/gms7930-spring2020-parikh-rnaseq/blob/master/images/putty_connect.png)
+### 3. Login with USF NetID username and password
+ ![](https://github.com/parikhhm/gms7930-spring2020-parikh-rnaseq/blob/master/images/hpc_login.png)
+
 ## Install Miniconda:  
-### 1.  Copy link address for Miniconda Linux 64-bit for Python 3.7 [here](https://docs.conda.io/en/latest/miniconda.html).
+### 1. Copy link address for Miniconda Linux 64-bit for Python 3.7 [here](https://docs.conda.io/en/latest/miniconda.html).
     
 ![](https://github.com/parikhhm/gms7930-spring2020-parikh-rnaseq/blob/master/images/conda_download.png)
 
-### 2.  Download and install Miniconda3 to home directory on HPC
+### 2. Download and install Miniconda3 to home directory on HPC
 ```
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
