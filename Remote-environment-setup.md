@@ -65,6 +65,7 @@ Software sources:
 | Tool | Source |
 |---|---|
 | FASTQC | https://www.bioinformatics.babraham.ac.uk/projects/fastqc/ |
+| Flexbar | https://github.com/seqan/flexbar |
 | SAMTOOLS | http://www.htslib.org/ |
 | STAR | https://github.com/alexdobin/STAR |
 | RNASEQC | https://github.com/broadinstitute/rnaseqc/releases |
