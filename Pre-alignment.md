@@ -1,3 +1,4 @@
+# Get RNAseq raw files
 ### 1. Create and move into new project directory
 ```
 #Create new project directory
