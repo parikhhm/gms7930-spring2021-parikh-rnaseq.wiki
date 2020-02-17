@@ -1,8 +1,7 @@
 ## Get raw sequence data
 
-### 1. Create data dir and copy over fastq files from shares dir
+### 1. Copy over fastq files from shares dir
 ```
-mkdir data
 cp /shares/gms7930.003s20.vu/data/*.fastq data/
 ```
 
