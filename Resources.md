@@ -3,6 +3,7 @@
 * [Unix cheat sheet](https://files.fosswire.com/2007/08/fwunixref.pdf)
 ### Tools
 * [Fastqc](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
+* [Flexbar](https://github.com/seqan/flexbar)
 * [Picard](https://broadinstitute.github.io/picard/)
 * [Samtools](http://www.htslib.org/)
 * [RNA-SeQC](https://github.com/broadinstitute/rnaseqc/releases)
