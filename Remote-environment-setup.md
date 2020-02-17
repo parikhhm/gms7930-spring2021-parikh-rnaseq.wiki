@@ -32,7 +32,14 @@ bash Miniconda3-latest-Linux-x86_64.sh
 ### Create conda env from pre-made yml file
 ```
 conda env create -f /shares/gms7930.003s20.vu/gms7930_rnaseq.yml
+
+#See available conda environments
+conda env list
+
 source activate gms7930
+
+#See packages in current conda env
+conda list
 ```
 
 ### OR create conda env from scratch
