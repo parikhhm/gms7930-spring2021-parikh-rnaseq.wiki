@@ -62,3 +62,25 @@ Software sources:
 | STAR | https://github.com/alexdobin/STAR |
 | RNASEQC | https://github.com/broadinstitute/rnaseqc/releases |
 | Picard | https://broadinstitute.github.io/picard/ |
+
+## Set up project directory
+### 1. Create and move into new project directory
+```
+#Create new project directory
+mkdir gms7930_rnaseq
+
+#Move into project directory
+cd gms7930_rnaseq
+
+#Print working directory (current location)
+pwd
+
+#List items in current directory
+ls
+```
+### 2. Create sub-directories
+```
+mkdir data
+mkdir output
+ls
+```
