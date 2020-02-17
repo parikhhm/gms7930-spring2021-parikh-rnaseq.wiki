@@ -30,19 +30,17 @@ bash Miniconda3-latest-Linux-x86_64.sh
 
 ## Create and activate new conda env
 ```
-conda create -n gms7930 python=3.5
+#Create conda env from pre-made yml file
+conda env create -f /shares/gms7930.003s20.vu/gms7930_rnaseq.yml
 source activate gms7930
 ```
 
-Software sources:  
-FASTQC: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/  
-SAMTOOLS: http://www.htslib.org/  
-STAR: https://github.com/alexdobin/STAR  
-RNASEQC: https://github.com/broadinstitute/rnaseqc/releases  
-Picard: https://broadinstitute.github.io/picard/  
-
-Install packages (https://anaconda.org/)
 ```
+#Create new conda env
+conda create -n gms7930 python=3.5
+source activate gms7930
+
+#Install packages individually (https://anaconda.org/)
 conda install -c bioconda star
 conda install -c bioconda samtools
 conda install -c bioconda picard
@@ -51,5 +49,15 @@ conda install -c bioconda rna-seqc
 
 OR
 
+#Install packages at same time
 conda install -c bioconda star samtools picard fastqc rna-seqc
 ```
+
+Software sources:  
+| Tool | Source |
+|---|---|
+| FASTQC | https://www.bioinformatics.babraham.ac.uk/projects/fastqc/ |
+| SAMTOOLS | http://www.htslib.org/ |
+| STAR | https://github.com/alexdobin/STAR |
+| RNASEQC | https://github.com/broadinstitute/rnaseqc/releases |
+| Picard | https://broadinstitute.github.io/picard/ |
