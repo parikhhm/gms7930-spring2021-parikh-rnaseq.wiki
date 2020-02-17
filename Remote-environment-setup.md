@@ -1,7 +1,7 @@
 ## Download PUTTY
 ### 1. Download portable PuTTY [here](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
  ![](https://github.com/parikhhm/gms7930-spring2020-parikh-rnaseq/blob/master/images/putty_install.png)
-### 2. Open putty and specify 'Host Name: sc.rc.usf.edu` and `Port: 22`
+### 2. Open putty and specify `Host Name: sc.rc.usf.edu` and `Port: 22`
  ![](https://github.com/parikhhm/gms7930-spring2020-parikh-rnaseq/blob/master/images/putty_connect.png)
 ### 3. Login with USF NetID username and password
  ![](https://github.com/parikhhm/gms7930-spring2020-parikh-rnaseq/blob/master/images/hpc_login.png)
