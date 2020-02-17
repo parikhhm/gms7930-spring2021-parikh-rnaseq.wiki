@@ -1,1 +1,1 @@
-Welcome to the gms7930-spring2020-parikh-rnaseq wiki!
+1. [Remote environment setup](Remote-environment-setup)
