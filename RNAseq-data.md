@@ -3,7 +3,7 @@
 #Create new project directory
 mkdir gms7930_rnaseq
 
-#Move to project directory
+#Move into project directory
 cd gms7930_rnaseq
 
 #Print working directory (current location)
