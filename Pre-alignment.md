@@ -26,13 +26,14 @@ fastqc data/UHR_Rep1_ERCC-Mix1_Build37-ErccTranscripts-chr22.read* -o output
 ```
 
 ### 3. View fastqc output
+
+To view fastqc html report use FTP software like [FileZilla](https://filezilla-project.org/) or [scp](https://linux.die.net/man/1/scp) to move html reports to computer with web browser
+* [Read 1](https://htmlpreview.github.io/?https://github.com/parikhhm/gms7930-spring2020-parikh-rnaseq/blob/master/html/UHR_Rep1_ERCC-Mix1_Build37-ErccTranscripts-chr22.read1_fastqc.html)
+* [Read 2](https://htmlpreview.github.io/?https://github.com/parikhhm/gms7930-spring2020-parikh-rnaseq/blob/master/html/UHR_Rep1_ERCC-Mix1_Build37-ErccTranscripts-chr22.read2_fastqc.html)
+
+To view raw output:  
 ```
 cd output
-
-#To view fastqc report:
-
-
-#To view raw output:
 
 #Unzip both zipped fastqc output folders
 unzip '*.zip'
