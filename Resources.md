@@ -6,5 +6,5 @@
 * [Flexbar](https://github.com/seqan/flexbar)
 * [Picard](https://broadinstitute.github.io/picard/)
 * [Samtools](http://www.htslib.org/)
-* [RNA-SeQC](https://github.com/broadinstitute/rnaseqc/releases)
+* [Stringtie](https://ccb.jhu.edu/software/stringtie/)
 * [STAR](https://github.com/alexdobin/STAR)
